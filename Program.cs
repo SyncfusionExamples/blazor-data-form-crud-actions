@@ -1,5 +1,4 @@
 using BlazorDataFormCRUD.Components;
-using BlazorDataFormCRUD.Data;
 using Syncfusion.Blazor;
 
 var builder = WebApplication.CreateBuilder(args);
